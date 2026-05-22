@@ -15,7 +15,7 @@ FOLDER STRUCTURE:
       ... (all plant folders)
     output\           <- compiled file appears here daily
 """
-
+#hello world
 import os, re, shutil
 from datetime import date, datetime
 # ── AUTOMATION (uncomment when ready) ─────────────────────────
